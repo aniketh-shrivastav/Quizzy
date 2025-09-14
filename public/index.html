@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>YouTube GPT Quiz Creator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Quizzy</h1>
+
+      <label>
+        YouTube URL or ID
+        <input id="videoUrl" placeholder="https://youtu.be/..." />
+      </label>
+
+      <label>
+        Number of questions
+        <input id="numQs" type="number" value="5" min="1" max="20" />
+      </label>
+
+      <label>
+        Difficulty
+        <select id="difficulty">
+          <option>easy</option>
+          <option selected>medium</option>
+          <option>hard</option>
+        </select>
+      </label>
+
+      <label
+        >Paste transcript (optional)
+        <textarea
+          id="transcript"
+          rows="6"
+          placeholder="Optional: paste transcript to improve question quality"
+        ></textarea>
+      </label>
+
+      <button id="generate">Generate Quiz</button>
+
+      <section id="status"></section>
+
+      <section id="quizOutput"></section>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
